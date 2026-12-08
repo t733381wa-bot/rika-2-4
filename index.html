@@ -903,6 +903,32 @@
             document.getElementById("student-number").value = appState.studentNumber || "";
             document.getElementById("student-name").value = appState.studentName || "";
 
+            // 記述欄のリアルタイム自動保存バインド（授業回を切り替えずにタブレットを閉じても消えないようにする）
+            const autoSaveInputIds = [
+                "pre-knowledge",
+                "post-knowledge",
+                "post-growth",
+                "post-mission",
+                "lesson-reflection",
+                "lesson-next-goal"
+            ];
+            autoSaveInputIds.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.addEventListener("input", () => captureCurrentFormToState(false));
+                    el.addEventListener("change", () => captureCurrentFormToState(false));
+                }
+            });
+
+            // タブレットのスリープ・タブ切り替え・ページ離脱時にも確実に端末へ保存する
+            document.addEventListener("visibilitychange", () => {
+                if (document.visibilityState === "hidden") {
+                    captureCurrentFormToState(false);
+                }
+            });
+            window.addEventListener("pagehide", () => captureCurrentFormToState(false));
+            window.addEventListener("beforeunload", () => captureCurrentFormToState(false));
+
             selectLesson(appState.currentLessonId || "1");
             updateCompletedCounter();
         });
@@ -1332,7 +1358,7 @@
         }
 
         async function saveAndSubmit() {
-            // 生徒情報の入力チェック
+            // 生徒情報の取得・保存
             const sClass = document.getElementById("student-class").value.trim();
             const sNum = document.getElementById("student-number").value.trim();
             const sName = document.getElementById("student-name").value.trim();
@@ -1341,13 +1367,7 @@
             appState.studentNumber = sNum;
             appState.studentName = sName;
 
-            if (!sClass || !sNum || !sName) {
-                showToast("上の「クラス・番号・名前」を入力してから保存してください！", "error");
-                document.getElementById("student-class").focus();
-                return;
-            }
-
-            // ローカル保存実行
+            // クラス・番号・名前の入力有無にかかわらず、まず端末内（localStorage）へ確実に保存を実行
             captureCurrentFormToState(true);
 
             const lesson = LESSONS.find(l => l.id === appState.currentLessonId);
@@ -1361,6 +1381,13 @@
             const gasUrl = getGasUrl();
             if (!gasUrl) {
                 showToast(`【${lesson.koma}】を端末に保存しました！（※スプレッドシート連携は未設定）`, "success");
+                return;
+            }
+
+            // スプレッドシート送信時はクラス・番号・名前の入力を必須チェック
+            if (!sClass || !sNum || !sName) {
+                showToast(`【${lesson.koma}】を端末には保存しましたが、スプレッドシート送信には上の「クラス・番号・名前」の入力が必要です！`, "error");
+                document.getElementById("student-class").focus();
                 return;
             }
 
