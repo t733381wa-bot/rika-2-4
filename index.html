@@ -180,6 +180,7 @@
                 </div>
             </div>
 
+            <!-- クイックアクセス・ピルタブ -->
             <div id="lesson-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
             </div>
         </section>
@@ -189,7 +190,7 @@
              ========================================================= -->
         <div id="worksheet-view" class="space-y-5">
 
-            <!-- 授業ヘッダー -->
+            <!-- 授業ヘッダー（今日の流れ・Goal） -->
             <section class="card-box bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
                 <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-100">
                     <div class="flex items-center gap-2.5">
@@ -227,11 +228,11 @@
                     <label for="pre-knowledge" class="block text-sm font-bold text-navy-800 mb-2">
                         Q. 電気について知っていることはありますか？（生活で使われている例、小学校で習ったこと、不思議に思うことなど）
                     </label>
-                    <textarea id="pre-knowledge" rows="6" placeholder="例：冬にドアノブをさわるとバチッと静電気が起きる。乾電池の＋極と−極をつなぐと豆電球がつく。雷も電気の仲間だと聞いたことがある。" class="auto-save-input w-full rounded-xl border border-slate-300 p-3.5 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
+                    <textarea id="pre-knowledge" rows="6" placeholder="例：冬にドアノブをさわるとバチッと静電気が起きる。乾電池の＋極と−極をつなぐと豆電球がつく。雷も電気の仲間だと聞いたことがある。" class="w-full rounded-xl border border-slate-300 p-3.5 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                 </section>
             </div>
 
-            <!-- 【特殊画面B】学習後専用フォーム -->
+            <!-- 【特殊画面B】学習後（単元のまとめ）専用フォーム -->
             <div id="post-unit-panel" class="hidden space-y-5">
                 <section class="card-box bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-5">
                     <div>
@@ -242,7 +243,7 @@
                         <label for="post-knowledge" class="block text-sm font-bold text-navy-800 mb-1.5">
                             Q1. 電気について知っていること・説明できるようになったことは何ですか？
                         </label>
-                        <textarea id="post-knowledge" rows="4" placeholder="例：電流・電圧・抵抗にはオームの法則（電圧＝電流×抵抗）の関係があり、電熱線の発熱量は電力（電圧×電流）と時間に比例することがわかった。" class="auto-save-input w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
+                        <textarea id="post-knowledge" rows="4" placeholder="例：電流・電圧・抵抗にはオームの法則（電圧＝電流×抵抗）の関係があり、電熱線の発熱量は電力（電圧×電流）と時間に比例することがわかった。" class="w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                     </div>
 
                     <div class="pt-4 border-t border-slate-100">
@@ -256,14 +257,14 @@
                         <label for="post-growth" class="block text-sm font-bold text-navy-800 mb-1.5">
                             Q2. 学習前と学習後を比べて、自分の考えで変わったこと、あなたが成長した部分は何ですか？
                         </label>
-                        <textarea id="post-growth" rows="4" placeholder="例：最初は感覚で回路をつないでいたけれど、電流計や電圧計の数値から根拠をもって実験結果を考察できるようになった。" class="auto-save-input w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
+                        <textarea id="post-growth" rows="4" placeholder="例：最初は感覚で回路をつないでいたけれど、電流計や電圧計の数値から根拠をもって実験結果を考察できるようになった。" class="w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                     </div>
 
                     <div class="pt-4 border-t border-slate-100">
                         <label for="post-mission" class="block text-sm font-bold text-navy-800 mb-1.5 flex items-center gap-1.5">
                             <i class="fa-solid fa-wind text-amber-600"></i> Q3. ミッション「最強ドライヤー制作」の振り返り（工夫した点・科学的な根拠）
                         </label>
-                        <textarea id="post-mission" rows="4" placeholder="例：電力を大きくするために抵抗の小さい電熱線を並列につなぎ、さらに風の当て方を工夫したことで自然乾燥の42%の時間で乾かすことができた。" class="auto-save-input w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
+                        <textarea id="post-mission" rows="4" placeholder="例：電力を大きくするために抵抗の小さい電熱線を並列につなぎ、さらに風の当て方を工夫したことで自然乾燥の42%の時間で乾かすことができた。" class="w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                     </div>
                 </section>
             </div>
@@ -329,7 +330,7 @@
                     </div>
                 </section>
 
-                <!-- 2. 自己評価＆自動フィードバック -->
+                <!-- 2. 自己評価（1〜5）＆ 自動フィードバック -->
                 <section class="card-box bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-5">
                     <div>
                         <h4 class="text-base font-black text-navy-900 mb-1 flex items-center gap-2">
@@ -368,7 +369,6 @@
                         </div>
                     </div>
 
-                    <!-- 自動フィードバックパネル -->
                     <div id="auto-feedback-box" class="rounded-2xl p-4 sm:p-5 border-2 border-teal-500/40 bg-gradient-to-br from-teal-50 via-white to-amber-50/40 transition-all duration-300">
                         <div class="flex items-center gap-2 mb-2">
                             <span id="fb-badge" class="bg-teal-600 text-white text-xs font-black px-2.5 py-1 rounded-lg shadow-sm flex items-center gap-1.5">
@@ -409,21 +409,21 @@
                         <label for="lesson-reflection" class="block text-sm font-bold text-navy-800 mb-1.5">
                             上の「問いかけ」をヒントに、今日わかったこと・実験の考察・疑問点を書こう
                         </label>
-                        <textarea id="lesson-reflection" rows="4" placeholder="例：直列回路ではどの点でも電流の大きさが同じになった。なぜなら、電子の通り道が1本道で枝分かれしていないからだと考えた。" class="auto-save-input w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
+                        <textarea id="lesson-reflection" rows="4" placeholder="例：直列回路ではどの点でも電流の大きさが同じになった。なぜなら、電子の通り道が1本道で枝分かれしていないからだと考えた。" class="w-full rounded-xl border border-slate-300 p-3 text-sm leading-relaxed focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                     </div>
 
                     <div>
                         <label for="lesson-next-goal" class="block text-sm font-bold text-navy-800 mb-1.5">
                             次の授業に向けた自分の目標（学び方・実験での工夫など）
                         </label>
-                        <input type="text" id="lesson-next-goal" placeholder="例：次は並列回路の電流を予想してから実験し、直列回路との違いを表にまとめる。" class="auto-save-input w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none">
+                        <input type="text" id="lesson-next-goal" placeholder="例：次は並列回路の電流を予想してから実験し、直列回路との違いを表にまとめる。" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none">
                     </div>
                 </section>
             </div>
         </div>
 
         <!-- =========================================================
-             ビュー2：全19回の歩み一覧
+             ビュー2：全19回の歩み一覧（ポートフォリオ全体＆A4印刷ビュー）
              ========================================================= -->
         <div id="overview-view" class="hidden space-y-4">
             <div class="card-box bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
@@ -466,8 +466,7 @@
                                 <th class="p-2.5 font-bold">振り返り・考察の記録</th>
                             </tr>
                         </thead>
-                        <tbody id="overview-table-body" class="divide-y divide-slate-200">
-                        </tbody>
+                        <tbody id="overview-table-body" class="divide-y divide-slate-200"></tbody>
                     </table>
                 </div>
             </div>
@@ -480,7 +479,7 @@
         <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
             <div class="text-xs text-slate-500 hidden sm:flex items-center gap-1.5">
                 <i class="fa-solid fa-cloud-arrow-up text-amber-600"></i>
-                <span>入力内容は自動で端末に下書き保存されます。「保存する」で確定・送信します。</span>
+                <span id="autosave-status">入力内容は自動で端末に一時保存されます。</span>
             </div>
             <div class="flex items-center gap-2.5 w-full sm:w-auto justify-end">
                 <button type="button" onclick="window.print()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-xl flex items-center gap-1.5 transition">
@@ -500,7 +499,7 @@
         <span id="toast-msg">保存しました！</span>
     </div>
 
-    <!-- モーダル1：単元目標・評価規準確認モーダル -->
+    <!-- モーダル1：単元目標・評価規準 -->
     <div id="goal-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4 z-50 no-print">
         <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-5 sm:p-6 shadow-2xl space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
@@ -534,7 +533,7 @@
         </div>
     </div>
 
-    <!-- モーダル2：先生用設定 -->
+    <!-- モーダル2：先生用設定（GAS連携） -->
     <div id="gas-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4 z-50 no-print">
         <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 shadow-2xl space-y-5">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
@@ -551,4 +550,85 @@
                     Google Apps Script（GAS）ウェブアプリURL
                 </label>
                 <div class="flex flex-col sm:flex-row gap-2">
-                    <input type="url" id="gas-url-input" placeholder="https://script.google.com/macros/s/xxxxx/exec" class="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs sm
+                    <input type="url" id="gas-url-input" placeholder="https://script.google.com/macros/s/xxxxx/exec" class="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:border-emerald-600 outline-none">
+                    <button type="button" onclick="saveGasUrl()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition shrink-0">
+                        URLを保存する
+                    </button>
+                </div>
+                <p class="text-xs text-slate-500">
+                    ※生徒に配布する際は、公開URLの末尾に <code class="bg-slate-200 px-1.5 py-0.5 rounded text-slate-800">?gasUrl=発行されたURL</code> をつけて配布すると、生徒がURLを入力する手間が省けます。
+                </p>
+            </div>
+
+            <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                    <span class="text-sm font-bold text-navy-900">スプレッドシート側（Apps Script）に貼り付けるコード</span>
+                    <button type="button" onclick="copyGasCode()" class="bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+                        <i class="fa-regular fa-copy"></i> GASコードをコピー
+                    </button>
+                </div>
+                <pre id="gas-code-block" class="bg-slate-900 text-emerald-300 p-3.5 rounded-xl text-[11px] leading-relaxed overflow-x-auto font-mono select-all">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow([
+      "更新日時", "クラス", "番号", "名前", "授業回ID", "授業タイトル",
+      "最初感情(1-5)", "最後感情(1-5)", "課題解決度(1-5)", "目標達成度(1-5)",
+      "振り返り・考察", "次回への目標", "学習前知識", "学習後まとめ", "学習後成長", "ミッション振り返り"
+    ]);
+    sheet.getRange(1, 1, 1, 16).setFontWeight("bold").setBackground("#e2e8f0");
+  }
+  
+  var rows = sheet.getDataRange().getValues();
+  var targetRowIndex = -1;
+  
+  for (var i = 1; i &lt; rows.length; i++) {
+    if (String(rows[i][1]) === String(data.studentClass) &amp;&amp;
+        String(rows[i][2]) === String(data.studentNumber) &amp;&amp;
+        String(rows[i][4]) === String(data.lessonId)) {
+      targetRowIndex = i + 1;
+      break;
+    }
+  }
+  
+  var rowValues = [
+    new Date(),
+    data.studentClass || "",
+    data.studentNumber || "",
+    data.studentName || "",
+    data.lessonId || "",
+    data.lessonTitle || "",
+    data.emotionStart || "",
+    data.emotionEnd || "",
+    data.taskScore || "",
+    data.goalScore || "",
+    data.reflection || "",
+    data.nextGoal || "",
+    data.preKnowledge || "",
+    data.postKnowledge || "",
+    data.postGrowth || "",
+    data.postMission || ""
+  ];
+  
+  if (targetRowIndex &gt; 0) {
+    sheet.getRange(targetRowIndex, 1, 1, rowValues.length).setValues([rowValues]);
+  } else {
+    sheet.appendRow(rowValues);
+  }
+  
+  return ContentService.createTextOutput(JSON.stringify({ status: "success", updated: targetRowIndex &gt; 0 }))
+    .setMimeType(ContentService.MimeType.JSON);
+}</pre>
+            </div>
+        </div>
+    </div>
+
+    <textarea id="hidden-clipboard" class="sr-only" aria-hidden="true"></textarea>
+
+    <script>
+        const LESSONS = [
+            { id: "pre", koma: "学習前", shortLabel: "学習前", title: "学習前の記録（スタートライン）", flow: "・単元目標の確認・学習前の意識調査", goal: "これまでの経験や小学校の学習をもとに、電気について知っていることを書き出すことができる。", type: "pre" },
+            { id: "1", koma: "第1時", shortLabel: "1", title: "静電気 ＜実験＞ P232〜235", flow: "・説明・実験・まとめ・振り返り", goal: "静電気による現象が起こる仕組みを具体的に説明できる。", type: "regular" },
+            { id: "2", koma: "第2時", shortLabel: "2", title: "電気の性質 ＜実験＞ P232〜235", flow: "・実験・考察・まとめ・振り返り", goal: "電気の性質の実験を行い結果を科学的に考察することができる。", type: "regular" },
+            { id: "3", koma: "第3
